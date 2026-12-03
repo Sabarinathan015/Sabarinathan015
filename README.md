@@ -334,44 +334,9 @@ A frontend web project designed to showcase AirPods products through a dedicated
 
 <br/>
 
-<!-- GITHUB STATS -->
 
-<h2 align="center">📊 GitHub Statistics</h2>
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=Sabarinathan015&show_icons=true&hide_border=true&bg_color=1A1020&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0&include_all_commits=true" alt="GitHub Stats"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sabarinathan015&layout=compact&hide_border=true&bg_color=1A1020&title_color=EF93C4&text_color=F8BBD0" alt="Top Languages"/>
-</p>
 
-<br/>
-
-<!-- STREAK STATS -->
-
-<h2 align="center">🔥 GitHub Streak</h2>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Sabarinathan015&theme=dark&hide_border=true&background=1A1020&ring=EF93C4&fire=FF69B4&currStreakLabel=F8BBD0&sideLabels=EF93C4&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=F8BBD0" alt="GitHub Streak"/>
-</p>
-
-<br/>
-
-<!-- ACTIVITY GRAPH -->
-
-<h2 align="center">📈 Contribution Activity</h2>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sabarinathan015&bg_color=1A1020&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&hide_border=true&custom_title=Sabarinathan's%20Contribution%20Graph" width="100%" alt="Activity Graph"/>
-</p>
-
-<br/>
-
-<!-- CONTRIBUTION SNAKE -->
-
-<h2 align="center">🐍 My Contribution Snake</h2>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Sabarinathan015/Sabarinathan015/output/github-contribution-grid-snake.svg" alt="Contribution Snake Animation"/>
-</p>
 
 <!--
   GITHUB ACTION SETUP:
@@ -430,25 +395,11 @@ jobs:
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME">
+<a href="https://leetcode.com/u/Sabarinathan_bit015"/>
   <img src="https://img.shields.io/badge/LinkedIn-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 
-<a href="https://x.com/YOUR_X_USERNAME">
-  <img src="https://img.shields.io/badge/X-FF69B4?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
-</a>
 
-<a href="https://www.instagram.com/YOUR_INSTAGRAM_USERNAME">
-  <img src="https://img.shields.io/badge/Instagram-F8BBD0?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
-
-<a href="https://www.tiktok.com/@YOUR_TIKTOK_USERNAME">
-  <img src="https://img.shields.io/badge/TikTok-181717?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
-</a>
-
-<a href="https://www.youtube.com/@YOUR_YOUTUBE_USERNAME">
-  <img src="https://img.shields.io/badge/YouTube-FF69B4?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-</a>
 
 <a href="mailto:sabarisrv07@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-EF93C4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
